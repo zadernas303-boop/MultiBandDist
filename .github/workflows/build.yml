@@ -11,7 +11,7 @@ jobs:
       matrix:
         include:
           - name: macOS-universal-arm64-x86_64
-            os: macos-14
+            os: macos-15
           - name: Windows-x64
             os: windows-latest
     name: ${{ matrix.name }}
